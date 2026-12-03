@@ -30,7 +30,7 @@
     docker compose exec ckan ps aux
     docker compose exec ckan kill -HUP <process_id>
 ```
-4. To login to the container, type `bin/shell`.
+4. To login to the container, type `bin/shell`.   <-- Double-check this.
 
 ### Harvesting Test Records
 
