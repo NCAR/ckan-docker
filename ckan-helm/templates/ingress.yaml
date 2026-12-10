@@ -8,7 +8,7 @@ metadata:
   annotations:
     cert-manager.io/cluster-issuer: "incommon"
     traefik.ingress.kubernetes.io/service.serversscheme: "https"
-    traefik.ingress.kubernetes.io/router.entrypoints: websecure
+    #traefik.ingress.kubernetes.io/router.entrypoints: websecure
     #nginx.ingress.kubernetes.io/backend-protocol: "HTTPS"     <= Use with nginx-external ingress class
     ####  nginx.ingress.kubernetes.io/proxy-ssl-verify: "off"   <= This has been off for months
 spec:
