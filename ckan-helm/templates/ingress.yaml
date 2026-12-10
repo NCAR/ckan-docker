@@ -7,8 +7,10 @@ metadata:
     group: {{ .Values.webapp.group }}
   annotations:
     cert-manager.io/cluster-issuer: "incommon"
-    nginx.ingress.kubernetes.io/backend-protocol: "HTTPS"
-    #nginx.ingress.kubernetes.io/proxy-ssl-verify: "off"
+    traefik.ingress.kubernetes.io/service.serversscheme: "https"
+    traefik.ingress.kubernetes.io/router.entrypoints: websecure
+    #nginx.ingress.kubernetes.io/backend-protocol: "HTTPS"     <= Use with nginx-external ingress class
+    ####  nginx.ingress.kubernetes.io/proxy-ssl-verify: "off"   <= This has been off for months
 spec:
   ingressClassName: traefik-internal
   tls:
