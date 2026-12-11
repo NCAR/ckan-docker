@@ -25,7 +25,8 @@ spec:
       containers:
         - image: "{{ .Values.webapp.images.nginx }}:{{ .Values.webapp.tag }}"
           name: nginx
-          resources:
+          command: ["nginx", "-g", "daemon off;"]
+      resources:
             requests:
               cpu: "4"  # Example: request 250 milliCPU
             limits:
